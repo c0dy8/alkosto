@@ -1,0 +1,134 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    background-color: #004797;
+    height: auto;
+    border-bottom: 5px solid orange;
+}
+
+.navtop{
+    text-align: right;
+    color: white;    
+    margin-right: 17%;
+}
+
+.navtop .toplinks a {
+    padding: 8px;
+}
+
+.alkosto{
+    height: 10vh;
+    width: 40vh;
+    display: flex;
+    margin-left: 30vh;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: 200px 1fr 150px;
+}
+
+.alkosto img{
+    display: flex;
+    padding: 5px 30px;
+}
+
+.buscador{
+    margin-left: 55vh;
+    margin-top: 3vh;
+}
+
+.buscador input{
+    height: 40px;
+    width: 52vh;
+    border-radius: 8px;
+    border-style: none;
+}
+
+.icons{
+    margin-left: 150vh;
+    display: flex;
+    flex-wrap: wrap;
+    
+    color: #fff;
+    font-size: medium;
+    text-align: center;
+    background-color: 004797;
+    position: absolute;
+    margin-left: 143vh;
+    margin-top: 5.2vh;
+
+    gap: 20px;
+    
+}
+
+
+
+.nav {
+    display: flex;
+    background-color: #ececec;
+    flex-direction: column;
+    text-align: center;
+    color: blue;
+
+}
+
+.links{
+    text-align: center;
+    padding: 15px;
+}
+
+.nav a {
+    display: inline-block;
+    margin-right: 20px;
+    background-color: ececec;
+    text-align: center;
+}
+
+.nav a:hover {
+    background-color: blue;
+    color: #fff;
+}
+
+ul{
+    height: 100%;
+}
+
+.cards-products{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-content: end;
+}
+
+.imagen-principal{
+    justify-content: center;
+    background-color: #db2001;
+    position: relative;
+    background-image: url("imgs/baner-primary\ \(1\).webp");
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.main{
+    background-color: #db2001;
+}
+
+.card{
+    max-width: 70px;
+    max-height: 70px;
+}
